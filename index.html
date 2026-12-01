@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Generator | By Ahmed Almaghrabi</title>
+    <!-- Ubuntu Font -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <i class='bx bxs-palette'></i>
+            <span>ColorStudio</span>
+        </div>
+        <div class="actions">
+            <span class="hint">Press <kbd>Space</kbd> to generate</span>
+            <button id="generate-btn" class="btn-primary">
+                <i class='bx bx-refresh'></i> Generate
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="palette-container" class="palette-grid">
+            <!-- بطاقات الألوان بتتولد هنا عبر app.js -->
+        </section>
+    </main>
+
+    <!-- إشعار النسخ -->
+    <div id="toast" class="toast">
+        <i class='bx bx-check-circle'></i>
+        <span id="toast-msg">Color copied to clipboard!</span>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>
